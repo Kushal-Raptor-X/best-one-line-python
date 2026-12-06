@@ -1,7 +1,7 @@
 """Best One Line of Python — write the one-liner to /output/entry.txt."""
 from pathlib import Path
 
-# Final pick: Project Euler #16 density — digital sum of 2**1000 in one expression.
+# Final: digital sum of 2**1000 (Project Euler #16 density).
 LINE = "print(sum(map(int, str(2**1000))))"
 
 out = Path("/output")
